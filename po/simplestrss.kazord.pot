@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simplestrss.kazord\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2019-07-08 19:00+0000\n"
+"POT-Creation-Date: 2025-09-22 17:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,40 +17,32 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../qml/ManageRSS.qml:17
-msgid "RSS management"
+#: ../qml/About.qml:10
+msgid "About"
 msgstr ""
 
-#: ../qml/ManageRSS.qml:34 ../qml/PreviewRSS.qml:31
-msgid "Add RSS"
-msgstr ""
-
-#: ../qml/ManageRSS.qml:47
-msgid "Search"
-msgstr ""
-
-#: ../qml/ManageRSS.qml:52
-msgid "Close"
-msgstr ""
-
-#: ../qml/ManageRSS.qml:71
-msgid "Enter URL of feed"
-msgstr ""
-
-#: ../qml/Main.qml:45 ../qml/build/tmp/Main.qml:20 simplestrss.desktop.in.h:1
+#: ../qml/Main.qml:62 ../qml/build/tmp/Main.qml:20 simplestrss.desktop.in.h:1
 msgid "SimplestRSS"
 msgstr ""
 
-#: ../qml/ViewDetailRSSWebview.qml:11
-msgid "View site"
+#: ../qml/ManageRSS.qml:18
+msgid "RSS management"
 msgstr ""
 
-#: ../qml/ViewDetailRSS.qml:12
-msgid "Detail article"
+#: ../qml/ManageRSS.qml:35 ../qml/PreviewRSS.qml:31
+msgid "Add RSS"
 msgstr ""
 
-#: ../qml/ViewDetailRSS.qml:18
-msgid "Attempt to recover content"
+#: ../qml/ManageRSS.qml:48
+msgid "Search"
+msgstr ""
+
+#: ../qml/ManageRSS.qml:53
+msgid "Close"
+msgstr ""
+
+#: ../qml/ManageRSS.qml:72
+msgid "Enter URL of feed"
 msgstr ""
 
 #: ../qml/PreviewRSS.qml:15
@@ -61,98 +53,114 @@ msgstr ""
 msgid "RSS settings"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:101
+#: ../qml/SettingsRSS.qml:118
 msgid "Color"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:131
+#: ../qml/SettingsRSS.qml:149
 msgid "Color of feed (ex: #B1B1B1 OR grey)"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:143
+#: ../qml/SettingsRSS.qml:161
 msgid "Item"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:185
+#: ../qml/SettingsRSS.qml:204
 msgid "Container for one article inside the feed"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:197
+#: ../qml/SettingsRSS.qml:216
 msgid "Link"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:197
+#: ../qml/SettingsRSS.qml:216
 msgid "Url of the article"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:198
+#: ../qml/SettingsRSS.qml:217
 msgid "Author"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:198
+#: ../qml/SettingsRSS.qml:217
 msgid "Should contains the source/writer"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:199
+#: ../qml/SettingsRSS.qml:218
 msgid "Category"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:199
+#: ../qml/SettingsRSS.qml:218
 msgid "For filtering"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:200
+#: ../qml/SettingsRSS.qml:219
 msgid "Title"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:200
+#: ../qml/SettingsRSS.qml:219
 msgid "Title of article"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:201
+#: ../qml/SettingsRSS.qml:220
 msgid "Description"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:201
+#: ../qml/SettingsRSS.qml:220
 msgid "Description of the article"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:202
+#: ../qml/SettingsRSS.qml:221
 msgid "Media"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:202
+#: ../qml/SettingsRSS.qml:221
 msgid "Image for article"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:203
+#: ../qml/SettingsRSS.qml:222
 msgid "Date"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:203
+#: ../qml/SettingsRSS.qml:222
 msgid "Don't forget to select the right date format, it's needed ordering"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:286
+#: ../qml/SettingsRSS.qml:305
 msgid "Format date"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:352
+#: ../qml/SettingsRSS.qml:371
 msgid "Date format to parse"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:363
+#: ../qml/SettingsRSS.qml:382
 msgid "Content: cleanup HTML"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:392
+#: ../qml/SettingsRSS.qml:412
 msgid "Remove all HTML elements"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:403
+#: ../qml/SettingsRSS.qml:423
 msgid "Content: decode special charachers"
 msgstr ""
 
-#: ../qml/SettingsRSS.qml:434
+#: ../qml/SettingsRSS.qml:455
 msgid "Convert &xxx; into readable characters"
+msgstr ""
+
+#: ../qml/ViewDetailRSS.qml:12
+msgid "Detail article"
+msgstr ""
+
+#: ../qml/ViewDetailRSS.qml:18
+msgid "Open in browser"
+msgstr ""
+
+#: ../qml/ViewDetailRSS.qml:25
+msgid "Attempt to recover content"
+msgstr ""
+
+#: ../qml/ViewDetailRSSWebview.qml:10
+msgid "View site"
 msgstr ""

@@ -1,4 +1,5 @@
 {
-  "template": "cmake",
-  "kill": "simplestrss"
+  "builder": "cmake",
+  "kill": "simplestrss",
+  "clickable_minimum_required": "8.4"
 }

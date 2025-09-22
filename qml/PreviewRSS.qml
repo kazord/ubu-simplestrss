@@ -2,7 +2,7 @@ import QtQuick 2.4
 import QtQuick.Controls 2.2
 import QtQuick.Layouts 1.1
 import QtQuick.Controls 2.2
-import Ubuntu.Components 1.3
+import Lomiri.Components 1.3
 import RSSCore 1.0
 import QtQuick.XmlListModel 2.0
 import QtGraphicalEffects 1.0
