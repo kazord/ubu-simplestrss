@@ -2,11 +2,11 @@ import QtQuick 2.4
 import QtQuick.Controls 2.2
 import QtQuick.Layouts 1.1
 import QtQuick.Controls 2.2
-import Ubuntu.Components 1.3
+import Lomiri.Components 1.3
 import RSSCore 1.0
 import QtQuick.XmlListModel 2.0
 import QtGraphicalEffects 1.0
-import Ubuntu.Components.ListItems 1.3 as ListItem
+import Lomiri.Components.ListItems 1.3 as ListItem
     
 Page {
 	id: settingsRSS
@@ -121,7 +121,7 @@ Page {
                     anchors.left: parent.left
                     anchors.leftMargin: units.gu(2)
                     verticalAlignment: Text.AlignVCenter
-                    color: if(Theme.name != "Ubuntu.Components.Themes.Ambiance"){"white"}else{"black"}
+                    color: if(Theme.name != "Lomiri.Components.Themes.Ambiance"){"white"}else{"black"}
                     
                     TextField {
                         id: textFieldColor
@@ -164,7 +164,7 @@ Page {
                     anchors.left: parent.left
                     anchors.leftMargin: units.gu(2)
                     verticalAlignment: Text.AlignVCenter
-                    color: if(Theme.name != "Ubuntu.Components.Themes.Ambiance"){"white"}else{"black"}
+                    color: if(Theme.name != "Lomiri.Components.Themes.Ambiance"){"white"}else{"black"}
 
                     ComboBox {
                         id:comboboxitem
@@ -240,7 +240,7 @@ Page {
                     anchors.left: parent.left
                     anchors.leftMargin: units.gu(2)
                     anchors.verticalCenter: parent.verticalCenter
-                    color: if(Theme.name != "Ubuntu.Components.Themes.Ambiance"){"white"}else{"black"}
+                    color: if(Theme.name != "Lomiri.Components.Themes.Ambiance"){"white"}else{"black"}
     
                     ComboBox {
 			id:comboboxtitle
@@ -308,7 +308,7 @@ Page {
                     anchors.left: parent.left
                     anchors.leftMargin: units.gu(2)
                     verticalAlignment: Text.AlignVCenter
-                    color: if(Theme.name != "Ubuntu.Components.Themes.Ambiance"){"white"}else{"black"}
+                    color: if(Theme.name != "Lomiri.Components.Themes.Ambiance"){"white"}else{"black"}
                         
                     ComboBox {
 			id: comboboxdateformat
@@ -385,7 +385,7 @@ Page {
                     anchors.left: parent.left
                     anchors.leftMargin: units.gu(2)
                     verticalAlignment: Text.AlignVCenter
-                    color: if(Theme.name != "Ubuntu.Components.Themes.Ambiance"){"white"}else{"black"}
+                    color: if(Theme.name != "Lomiri.Components.Themes.Ambiance"){"white"}else{"black"}
      			Switch {
 			anchors.left: parent.right
                         anchors.leftMargin: units.gu(2)
@@ -426,7 +426,7 @@ Page {
                     anchors.left: parent.left
                     anchors.leftMargin: units.gu(2)
                     verticalAlignment: Text.AlignVCenter
-                    color: if(Theme.name != "Ubuntu.Components.Themes.Ambiance"){"white"}else{"black"}
+                    color: if(Theme.name != "Lomiri.Components.Themes.Ambiance"){"white"}else{"black"}
                         
      			Switch {
 			anchors.left: parent.right

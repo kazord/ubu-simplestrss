@@ -1,6 +1,6 @@
 import QtQuick 2.4
 import QtQuick.Controls 2
-import Ubuntu.Components 1.3
+import Lomiri.Components 1.3
 import Qt.labs.settings 1.0
 import RSSCore 1.0
 
@@ -62,7 +62,7 @@ Page {
                 wrapMode:Text.WordWrap
 		horizontalAlignment:Text.AlignJustify
                 text: viewDetailNews.descNews
-                color: if(Theme.name != "Ubuntu.Components.Themes.Ambiance"){"white"}else{"black"}
+                color: if(Theme.name != "Lomiri.Components.Themes.Ambiance"){"white"}else{"black"}
             }   
             
         }//column
